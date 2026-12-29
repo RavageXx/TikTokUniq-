@@ -93,54 +93,7 @@
 
 ---
 
-## Быстрый старт
-
-### Вариант 1: Локально из Termux (Android)
-
-```bash
-pkg update && pkg install -y python git
-mkdir -p ~/proj/tikunique && cd ~/proj/tikunique
-# Положите index.html, README.md и PNG-файлы из /storage/emulated/0/Download/
-python3 -m http.server 8080
-```
-
-Откройте в Chrome/Firefox: `http://127.0.0.1:8080/index.html`
-
-> Совет: запускайте `index.html` напрямую в браузере или через локальный сервер — встроенные WebView-просмотрщики иногда блокируют внешние переходы (`https://t.me/...`), буфер обмена и скачивание Blob-файлов.
-
-### Вариант 2: Публикация на GitHub Pages
-
-```bash
-cd ~/proj/tikunique
-git init
-git add index.html README.md banner.png showcase.png features-card.png
-git commit -m "feat: TikUnique release and README showcase"
-git branch -M main
-```
-
-После привязки удалённого репозитория и `git push -u origin main`:
-1. Перейдите в **Settings → Pages** вашего репозитория.
-2. Выберите **Source: Deploy from a branch**, ветку **`main`** и папку **`/ (root)`**.
-3. Нажмите **Save** — через минуту веб-приложение станет доступно по HTTPS (работает `navigator.clipboard`, `MediaRecorder` и `Notification API`).
-
----
-
-## Структура репозитория
-
-```text
-.
-├── index.html         # Самодостаточное однофайловое приложение (HTML5 + CSS + JS)
-├── README.md          # Документация и оформление репозитория
-├── banner.png         # Hero-баннер для шапки GitHub (1280×420)
-├── showcase.png       # Коллаж рабочих экранов и ключевых фич (1280×760)
-└── features-card.png  # Бенто-карточка 6 модулей приложения (1280×520)
-```
-
----
-
-<div align="center">
-
-**Создатель:** `RavageXx` · **Telegram-канал:** [@tiktok_uniq](https://t.me/tiktok_uniq)
+)
 
 *Сделано с акцентом на мобильную скорость, чистый UI и полную автономность без серверов.*
 
